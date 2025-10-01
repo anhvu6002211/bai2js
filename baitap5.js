@@ -1,0 +1,10 @@
+// ==================== Bài Tập 5 ====================
+// Các phép toán cơ bản
+let a = 15, b = 4;
+
+console.log("Tổng:", a + b);
+console.log("Hiệu:", a - b);
+console.log("Tích:", a * b);
+console.log("Thương:", a / b);
+console.log("Dư số:", a % b);
+console.log("Lũy thừa:", a ** b);
